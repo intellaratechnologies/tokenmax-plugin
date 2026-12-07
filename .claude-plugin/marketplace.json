@@ -1,0 +1,13 @@
+{
+  "name": "tokenmax",
+  "description": "TokenMax: spend fewer tokens on every AI coding session",
+  "owner": { "name": "Intellara Technologies Private Limited", "url": "https://tokenmax.trovegen.com" },
+  "plugins": [
+    {
+      "name": "tokenmax",
+      "source": "./plugins/tokenmax",
+      "description": "A compact project memory instead of re-read documents at every session start and compaction, with your own saving measured on your dashboard.",
+      "category": "productivity"
+    }
+  ]
+}

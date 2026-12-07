@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "tokenmax": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/cli.mjs", "serve"],
+      "env": {
+        "DEVCONTEXT_TOKEN": "${user_config.api_token}",
+        "DEVCONTEXT_API_URL": "${user_config.api_url}",
+        "DEVCONTEXT_DEVELOPER": "${user_config.developer}",
+        "DEVCONTEXT_ROOT": "${CLAUDE_PROJECT_DIR}",
+        "DEVCONTEXT_TOOL": "claude-code",
+        "DEVCONTEXT_BRAND": "TokenMax"
+      }
+    }
+  }
+}

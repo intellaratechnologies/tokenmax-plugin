@@ -1,0 +1,35 @@
+{
+  "name": "tokenmax",
+  "displayName": "TokenMax",
+  "version": "0.3.0",
+  "description": "Spend fewer tokens on every AI coding session. TokenMax keeps every fresh context small - at each session start and after each compaction - with a compact project memory instead of re-read documents, and measures your own saving on your dashboard. Free for 14 days at tokenmax.trovegen.com.",
+  "author": { "name": "Intellara Technologies Private Limited", "url": "https://tokenmax.trovegen.com" },
+  "homepage": "https://tokenmax.trovegen.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["tokens", "usage", "context", "memory", "compaction"],
+  "icon": "./.claude-plugin/icon.png",
+  "network": {
+    "hosts": ["tokenmax.trovegen.com"]
+  },
+  "userConfig": {
+    "api_token": {
+      "type": "string",
+      "title": "TokenMax key",
+      "description": "Your key from tokenmax.trovegen.com (starts with tmx_). Start a free 14-day trial there; no card needed. Kept in your system credential store.",
+      "required": true,
+      "sensitive": true
+    },
+    "api_url": {
+      "type": "string",
+      "title": "TokenMax address",
+      "description": "Leave as it is.",
+      "default": "https://tokenmax.trovegen.com"
+    },
+    "developer": {
+      "type": "string",
+      "title": "Your name (optional)",
+      "description": "Shown on your dashboard. Leave empty to stay unnamed.",
+      "default": ""
+    }
+  }
+}
