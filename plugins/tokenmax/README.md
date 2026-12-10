@@ -9,6 +9,9 @@ saving against your sessions from before you installed TokenMax.
 
 ## Install
 
+**In the assistant's panel inside an editor**, the `/plugin` commands below do not run: type `/plugins`, add the marketplace on the
+**Marketplaces** tab, then install **TokenMax** on the **Plugins** tab. In a terminal, use the commands.
+
 1. Start a free 14-day trial at **https://tokenmax.trovegen.com** (no card needed) and copy your key.
 2. In your AI coding assistant:
 

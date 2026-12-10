@@ -1,7 +1,7 @@
 {
   "name": "tokenmax",
   "displayName": "TokenMax",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Spend fewer tokens on every AI coding session. TokenMax keeps every fresh context small - at each session start and after each compaction - with a compact project memory instead of re-read documents, and measures your own saving on your dashboard. Free for 14 days at tokenmax.trovegen.com.",
   "author": { "name": "Intellara Technologies Private Limited", "url": "https://tokenmax.trovegen.com" },
   "homepage": "https://tokenmax.trovegen.com",
